@@ -51,6 +51,9 @@ SnippingTool.exe+0x29DDE → +0xB43BA        （"Flushing the clipboard for the 
 
 **发生率**：5 天日志内 167 个截图工具进程实例，**3 个**出现该形态（约 1.8%）。受控的"模式菜单直达全屏、立即退出"路径 30 次未复现——**该路径不走浮层刷新分支**。
 
+**完整证据**（时间线、33 帧栈、采集与判读方法、可复跑脚本；不含内存转储）：
+https://github.com/deepseekv41flash/snippingtool-clipboard-stall-2026-12
+
 ---
 
 ## 1. 摘要
