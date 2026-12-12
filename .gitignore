@@ -1,0 +1,19 @@
+# never publish local evidence artifacts
+*.dmp
+*.hdmp
+*.mdmp
+*.etl
+*.raw.csv
+*.eventlog
+
+# tool output
+runs/
+out/
+__pycache__/
+*.pyc
+*.log
+
+# editor / os
+.vscode/
+.DS_Store
+Thumbs.db

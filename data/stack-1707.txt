@@ -1,0 +1,86 @@
+PID 23408 / TID 33276 / HWND 0x4511C0 / x64 / UTC+08:00
+First three timestamps: dump saved; last timestamp: file write time (seconds).
+All offsets below in hex unless noted. SHA256 per file.
+
+2026-12-12T17:08:24.852+08:00  snip-23408-33276-2s.dmp
+bdafb4e6ebd473e58f48fb5356b4667eb12649e12d52d65e812c1e69c650b9ea
+  threads=40 (decimal), DataTransfer on TID 33276 only; handle stream=False
+  EDI=1  R14=RSP+0xd8  [R14]=0x10b8  EBX=0x57e40  R15D=19069531 (decimal)
+  FORMATETC: cfFormat=0xc0f7  dwAspect=1  lindex=-1  tymed=4; RenderFormat saved EDX=0xc0f7
+
+2026-12-12T17:08:32.857+08:00  snip-23408-33276-10s.dmp
+bcbe3cedd79f9030f5be36ad4f8b3f89551dc91d3432a4d675174a179d25adc4
+  threads=40 (decimal), DataTransfer on TID 33276 only; handle stream=False
+  EDI=1  R14=RSP+0xd8  [R14]=0x10b8  EBX=0x57e40  R15D=19069531 (decimal)
+  FORMATETC: cfFormat=0xc0f7  dwAspect=1  lindex=-1  tymed=4; RenderFormat saved EDX=0xc0f7
+
+2026-12-12T17:09:07.843+08:00  snip-23408-33276-45s.dmp
+1720d047c90cc38d77a2bdf41b2743b2160a641e8d82fdfc5b8c3974d2094079
+  threads=40 (decimal), DataTransfer on TID 33276 only; handle stream=False
+  EDI=1  R14=RSP+0xd8  [R14]=0x10b8  EBX=0x57e40  R15D=19069531 (decimal)
+  FORMATETC: cfFormat=0xc0f7  dwAspect=1  lindex=-1  tymed=4; RenderFormat saved EDX=0xc0f7
+
+2026-12-12T17:11:56+08:00  snip-23408-handles.dmp
+5bb82d5bf73a966fc0238f908612a3bea99b0f117508448a730db7d2300b76a1
+  threads=36 (decimal), DataTransfer on TID 33276 only; handle stream=False
+  EDI=1  R14=RSP+0xd8  [R14]=0x10b8  EBX=0x57e40  R15D=19069531 (decimal)
+  FORMATETC: cfFormat=0xc0f7  dwAspect=1  lindex=-1  tymed=4; RenderFormat saved EDX=0xc0f7
+
+Identical x64 unwind for all four dumps. Top frame = current PC; others = saved PCs.
+Frame | RSP delta | Module+RVA | function start RVA | export if known
+00      +0000       win32u.dll+0xaf64   0xaf50  NtUserMsgWaitForMultipleObjectsEx
+01      +0008       windows.applicationmodel.datatransfer.dll+0x4c307   0x4c238
+02      +0098       windows.applicationmodel.datatransfer.dll+0x5ff95   0x5fb6c
+03      +02e8       windows.applicationmodel.datatransfer.dll+0x3a97f   0x3a86c
+04      +0358       windows.applicationmodel.datatransfer.dll+0x2fa21   0x2f670
+05      +0418       windows.applicationmodel.datatransfer.dll+0x2e744   0x2e690
+06      +06c8       windows.applicationmodel.datatransfer.dll+0x710b   0x705c
+07      +06f8       windows.applicationmodel.datatransfer.dll+0x2ea18   0x2e920
+08      +0768       ole32.dll+0x85669   0x85590
+09      +0828       ole32.dll+0x38a65   0x389f8
+10      +0878       ole32.dll+0x3a774   0x3a668
+11      +0918       ole32.dll+0x27b71   0x27a80
+12      +0948       user32.dll+0x152e6   0x14f90
+13      +0aa8       user32.dll+0x14b6c   0x14ad0
+14      +0b08       user32.dll+0x3f543   0x3f510
+15      +0b68       ntdll.dll+0x16a474   0x16a450  KiUserCallbackDispatcher
+16      +0bf0       win32u.dll+0x2f84   0x2f70  NtUserGetClipboardData
+17      +0bf8       user32.dll+0x6d7f1   0x6d760  GetClipboardData
+18      +0c88       ole32.dll+0x3d5a8   0x3d51c
+19      +0cc8       ole32.dll+0x26ba6   0x26ac4
+20      +0d08       ole32.dll+0x26a0f   0x269a0  OleFlushClipboard
+21      +0d68       windows.applicationmodel.datatransfer.dll+0x6c880   0x6c780
+22      +0da8       SnippingTool.exe+0x31568   0x31540
+23      +0de8       SnippingTool.exe+0x31504   0x313e0
+24      +0e68       SnippingTool.exe+0x31604   0x31590
+25      +0ea8       SnippingTool.exe+0xb3d16   0xb3b80
+26      +0f48       SnippingTool.exe+0x2e664   0x2e63c
+27      +0fc8       SnippingTool.exe+0xb43ba   0xb4370
+28      +1048       SnippingTool.exe+0x29dde   0x28970
+29      +12f8       SnippingTool.exe+0x6a90   0x5d60
+30      +1738       SnippingTool.exe+0xdb199   0xdb090
+31      +1778       kernel32.dll+0x2dda7   0x2dd90  BaseThreadInitThunk
+32      +17a8       ntdll.dll+0xc97bc   0xc9790  RtlUserThreadStart
+
+Observer log (JSONL; the first observer timed out, not the target).
+{"time": "2026-12-12T17:08:24.627+08:00", "event": "matched", "sequence": 974, "pid": 23408, "tid": 33276, "hwnd": "0x4511c0", "window_class": "CLIPBRDWNDCLASS", "first_seen_s_ago": 2.005, "dumps": true}
+{"time": "2026-12-12T17:08:24.628+08:00", "event": "snapshot", "sequence": 974, "elapsed_s": 2.005, "tid": 33276}
+{"time": "2026-12-12T17:08:24.852+08:00", "event": "dump", "sequence": 974, "result": "snip-23408-33276-2s.dmp"}
+{"time": "2026-12-12T17:08:25.079+08:00", "event": "wait_chain", "sequence": 974, "tid": 33276, "cycle": false, "nodes": [{"type": "Thread", "status": "Blocked", "pid": 23408, "tid": 33276}]}
+{"time": "2026-12-12T17:08:25.080+08:00", "event": "after_snapshot", "sequence": 974, "same_window": true, "duration_s": 0.453}
+{"time": "2026-12-12T17:08:32.695+08:00", "event": "snapshot", "sequence": 974, "elapsed_s": 10.073, "tid": 33276}
+{"time": "2026-12-12T17:08:32.857+08:00", "event": "dump", "sequence": 974, "result": "snip-23408-33276-10s.dmp"}
+{"time": "2026-12-12T17:08:32.867+08:00", "event": "wait_chain", "sequence": 974, "tid": 33276, "cycle": false, "nodes": [{"type": "Thread", "status": "Blocked", "pid": 23408, "tid": 33276}]}
+{"time": "2026-12-12T17:08:32.867+08:00", "event": "after_snapshot", "sequence": 974, "same_window": true, "duration_s": 0.173}
+{"time": "2026-12-12T17:09:07.733+08:00", "event": "snapshot", "sequence": 974, "elapsed_s": 45.111, "tid": 33276}
+{"time": "2026-12-12T17:09:07.843+08:00", "event": "dump", "sequence": 974, "result": "snip-23408-33276-45s.dmp"}
+{"time": "2026-12-12T17:09:07.854+08:00", "event": "wait_chain", "sequence": 974, "tid": 33276, "cycle": false, "nodes": [{"type": "Thread", "status": "Blocked", "pid": 23408, "tid": 33276}]}
+{"time": "2026-12-12T17:09:07.854+08:00", "event": "after_snapshot", "sequence": 974, "same_window": true, "duration_s": 0.122}
+{"time": "2026-12-12T17:12:22.818+08:00", "event": "time_limit", "sequence": 974}
+
+Follow-up observer (local time):
+2026-12-12 17:12:47.454918 (4526528, 23408, 33276) 974
+2026-12-12 17:12:47.454979 0 974
+2026-12-12 17:12:57.475714 50 974
+2026-12-12 17:13:07.494335 100 974
+2026-12-12 17:13:09.898594 None 976

@@ -1,0 +1,30 @@
+event,date_time_utc+8,pid,tid,action,sequence,source
+A,2026-12-11 20:37:17.115,39904,,process created,,AppModel-Runtime/Admin 201
+A,2026-12-11 20:37:19.983,39904,39828,clipboard write #1,,Kernel-Clipboard/Operational 705
+A,2026-12-11 20:37:20.108,39904,39828,owner self-read,310,Kernel-Clipboard/Operational 706
+A,2026-12-11 20:39:35.572,39904,39828,clipboard write #2 (recovery),,Kernel-Clipboard/Operational 705
+A,2026-12-11 20:39:35.575,39904,39828,owner self-read,310,Kernel-Clipboard/Operational 706
+A,2026-12-11 20:39:35.636,8028,17388,external read (explorer.exe),312,Kernel-Clipboard/Operational 706
+A,2026-12-11 20:39:3x,39904,,process gone,,AppModel-Runtime/Admin 217
+B,2026-12-12 13:52:18.330,13284,,process created,,AppModel-Runtime/Admin 201
+B,2026-12-12 13:52:21.994,13284,36732,clipboard write #1,,Kernel-Clipboard/Operational 705
+B,2026-12-12 13:52:22.035,8028,17388,external read (explorer.exe),169,Kernel-Clipboard/Operational 706
+B,2026-12-12 13:52:22.047,13284,36732,owner self-read,169,Kernel-Clipboard/Operational 706
+B,2026-12-12 13:55:23.919,13284,36732,clipboard write #2 (recovery),,Kernel-Clipboard/Operational 705
+B,2026-12-12 13:55:23.926,8028,17388,external read (explorer.exe),171,Kernel-Clipboard/Operational 706
+B,2026-12-12 13:55:24.127,13216,13260,external read (cbdhsvc),171,Kernel-Clipboard/Operational 706
+B,2026-12-12 13:55:26.591,13284,,app container destroyed (process exit),,AppModel-Runtime/Admin 217
+C,2026-12-12 17:07:08.762,23408,,process created,,AppModel-Runtime/Admin 201
+C,2026-12-12 17:07:13.760,23408,33276,clipboard write #1,,Kernel-Clipboard/Operational 705
+C,2026-12-12 17:07:13.776,8028,17388,external read (explorer.exe),974,Kernel-Clipboard/Operational 706
+C,2026-12-12 17:07:13.806,23408,33276,owner self-read,974,Kernel-Clipboard/Operational 706
+C,2026-12-12 17:08:24.627,23408,33276,observer: lock held >=2s (hwnd 0x4511c0 CLIPBRDWNDCLASS),974,observer wait.jsonl
+C,2026-12-12 17:08:24.852,23408,33276,minidump 1 (40 threads),974,snip-23408-33276-2s.dmp
+C,2026-12-12 17:08:32.857,23408,33276,minidump 2 (40 threads),974,snip-23408-33276-10s.dmp
+C,2026-12-12 17:09:07.843,23408,33276,minidump 3 (40 threads),974,snip-23408-33276-45s.dmp
+C,2026-12-12 17:11:56.000,23408,33276,minidump 4 (36 threads),974,snip-23408-handles.dmp
+C,2026-12-12 17:13:09.840,23408,33276,clipboard write #2 (recovery),,Kernel-Clipboard/Operational 705
+C,2026-12-12 17:13:09.8408,23408,33276,owner self-read,974,Kernel-Clipboard/Operational 706
+C,2026-12-12 17:13:09.846,8028,17388,external read (explorer.exe),976,Kernel-Clipboard/Operational 706
+C,2026-12-12 17:13:10.057,13216,13260,external read (cbdhsvc),976,Kernel-Clipboard/Operational 706
+C,2026-12-12 17:13:12.450,23408,,process gone (container destroyed),,AppModel-Runtime/Admin 217
