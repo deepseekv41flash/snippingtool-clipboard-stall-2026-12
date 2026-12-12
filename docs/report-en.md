@@ -2,6 +2,8 @@
 
 *Independent user report, 2026-12-12. Not a Microsoft statement. No machine- or user-identifying information is included; memory dumps are intentionally not published.*
 
+**Filed to Microsoft Feedback Hub:** https://aka.ms/AA14n9qn (feedback id `c3ad54f8-c2c9-4a4a-aaeb-9f29d247d54e`) — Windows Insider Beta, build 26320.10137.
+
 ## Environment
 
 | item | value |

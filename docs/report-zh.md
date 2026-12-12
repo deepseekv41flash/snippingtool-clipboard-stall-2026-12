@@ -4,6 +4,7 @@
 > 应用：`Microsoft.ScreenSketch 11.2610.23.0`（2026-12-04 构建）
 > 系统：`Windows 11 26H2 Insider Beta, OS 26320.10137`
 > 文中不含用户可识别信息；转储文件不随报告分发。
+> **已提交 Microsoft Feedback Hub（2026-12-12）**：https://aka.ms/AA14n9qn ｜ feedback id `c3ad54f8-c2c9-4a4a-aaeb-9f29d247d54e`
 
 ---
 

@@ -1,5 +1,8 @@
 # Feedback Hub 提交草稿（正文 + 字段）
 
+> **状态：已提交 2026-12-12** → https://aka.ms/AA14n9qn ｜ feedback id `c3ad54f8-c2c9-4a4a-aaeb-9f29d247d54e`（contextid 973, form 1）
+> 本文件保留原始草稿，便于日后在**同一 feedback id** 下追加评论（如補上新的现场栈或观察）。
+
 > 用途：直接复制到 `Win+F` → 反馈中心。
 > 版本：对应 `Microsoft.ScreenSketch 11.2610.23.0` / `OS 26320.10137`（Insider Beta 26H2）。
 > 仓库（正文已内嵌）：https://github.com/deepseekv41flash/snippingtool-clipboard-stall-2026-12
@@ -88,7 +91,8 @@ https://github.com/deepseekv41flash/snippingtool-clipboard-stall-2026-12
 
 ---
 
-## 提交后要回填的两处
+## 提交后要回填的位置（已完成 2026-12-12）
 
-1. 本文件顶部与 `README.md` 的 `<pending>` → 换成 Feedback Hub 链接；
-2. `docs/report-zh.md` §10「上游提交通道」→ 同步该链接。
+1. ~~本文件顶部与 `README.md` 的 `<pending>`~~ → 已换成 https://aka.ms/AA14n9qn
+2. ~~`docs/report-zh.md` 头部 / `docs/report-en.md` 头部~~ → 已同步该链接
+3. `README.md` 的「公开讨论帖」仍为 `<pending>`：下一步发 Microsoft Q&A，并在正文引用仓库与本条 Feedback Hub 链接。

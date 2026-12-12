@@ -77,8 +77,9 @@ scripts/watch_snip.py       持锁触发时自动取小型转储 + 等待链（�
 
 ## 上游提交通道
 
-- Windows Insider（本缺陷所在通道）通过 **Feedback Hub** 提交；本条目的 Feedback Hub 链接在提交后补于此处：`<pending>`
-- 公开讨论帖：`<pending>`
+- **Feedback Hub（已提交，2026-12-12）**：https://aka.ms/AA14n9qn
+  · feedback id `c3ad54f8-c2c9-4a4a-aaeb-9f29d247d54e`（contextid 973, form 1）· 通道：Windows Insider Beta / `OS 26320.10137` / `SnippingTool 11.2610.23.0`
+- 公开讨论帖：`<pending>`（计划发 Microsoft Q&A，并在正文引用本仓库与上述 Feedback Hub 链接）
 
 ## 免责与许可
 
